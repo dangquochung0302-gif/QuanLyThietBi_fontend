@@ -1,0 +1,53 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  height: 100%;
+
+}
+
+/* Sidebar */
+.sidebar {
+  border-right: 1px solid #ccc;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+/* Main */
+.main {
+  width: 65%;
+  flex: 1;
+  padding: 15px;
+}
+.box {
+  border: 1px solid #000;
+  border-radius: 5px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+.box h3 {
+  margin-top: 0;
+  font-size: 16px;
+}
+
+/* Buttons */
+.btn {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn-cancel { background: #ccc; }
+.btn-save { background: #1E90FF; color: white; }
+
+/* Form */
+.form-group { margin-bottom: 10px; }
+
+.radio-group { margin: 10px 100px; height: 50px }
+.form-actions {
+  display: flex;
+  gap: 10px;
+}

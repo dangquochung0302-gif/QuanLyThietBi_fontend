@@ -1,0 +1,75 @@
+:host ::ng-deep .p-tree {
+    background: #ffffff;
+    border: none;
+    padding: 0.5rem 0.8rem;
+    font-family: "Inter", "Segoe UI", Tahoma, sans-serif;
+}
+
+/* === Node Content === */
+:host ::ng-deep .p-tree .p-treenode-content {
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    padding: 0.2rem 0.4rem;
+    transition: background 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+/* === Default Label === */
+:host ::ng-deep .p-tree .p-treenode-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #111827;
+    margin-left: 0.3rem;
+}
+
+/* === Hover === */
+:host ::ng-deep .p-tree .p-treenode-content:hover {
+    background: #f3f4f6;
+    cursor: pointer;
+}
+
+/* === Selected / Highlighted === */
+:host ::ng-deep .p-tree .p-treenode-content.p-highlight {
+    background: #020617;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+:host ::ng-deep .p-tree .p-treenode-content.p-highlight .p-treenode-label {
+    color: #ffffff;
+}
+
+/* === Folder & File Icons === */
+:host ::ng-deep .p-tree .pi-folder,
+:host ::ng-deep .p-tree .pi-folder-open {
+    color: #6b7280;
+}
+
+:host ::ng-deep .p-tree .pi-file {
+    color: #3b82f6;
+}
+
+/* === Expand/Collapse Toggler === */
+:host ::ng-deep .p-tree .p-tree-toggler {
+    color: #9ca3af;
+    margin-right: 0.4rem;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+:host ::ng-deep .p-tree .p-tree-toggler:hover {
+    color: #1d4ed8;
+    transform: scale(1.15);
+}
+
+/* === Indentation Lines === */
+:host ::ng-deep .p-tree .p-tree-node-children {
+    margin-left: 2px;
+    border-left: 1px dashed #e5e7eb;
+    padding-left: 0.6rem;
+}
+
+/* === Remove default focus outline === */
+:host ::ng-deep .p-tree .p-treenode-content:focus {
+    outline: none;
+    box-shadow: none;
+}

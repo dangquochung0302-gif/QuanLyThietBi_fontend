@@ -1,0 +1,46 @@
+.radio-container {
+  display: block;
+  margin-top: 10px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f9f9f9;
+}
+
+.p-field-radiobutton {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+label {
+  margin-left: 6px;
+  font-weight: 500;
+  height: 30px
+}
+
+:host ::ng-deep .p-radiobutton {
+    --p-radiobutton-width: 20px;
+    --p-radiobutton-height: 20px;
+    width: var(--p-radiobutton-width);
+    height: var(--p-radiobutton-height);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+}
+
+:host ::ng-deep .p-radiobutton-box {
+    border: 5px solid #3b82f6;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+}
+
+:host ::ng-deep .p-radiobutton-checked {
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    fill: #020617;
+}
+

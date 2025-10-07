@@ -1,0 +1,21 @@
+/* Global style */
+.p-inputtextarea {
+  width: 60%;
+  min-height: 120px;
+  font-size: 15px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: vertical; /* user can resize vertically only */
+  box-sizing: border-box;
+}
+
+/* Focus effect */
+.p-inputtextarea:focus {
+  border-color: #007ad9;   /* highlight */
+  box-shadow: 0 0 4px rgba(0, 122, 217, 0.4);
+  outline: none;
+}
+
+.form-group { margin-bottom: 10px; }
+.textarea{width: 100%}
